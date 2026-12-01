@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>COP31: El capital fósil dinamita la ciencia</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/cop31-el-capital-fosil-dinamita-la-ciencia/</description>
+      <link>https://rebelion.org/cop31-el-capital-fosil-dinamita-la-ciencia/</link>
+      <guid isPermaLink="false">71d60e57806ef229</guid>
+      <pubDate>Tue, 01 Dec 2026 01:57:19 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/71d60e57806ef229.mp3" length="11739888" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Fukushima: ¿Existe un horizonte más allá de la radiación?</title>
       <description>Rebelión · Ecología social — https://rebelion.org/fukushima-existe-un-horizonte-mas-alla-de-la-radiacion/</description>
       <link>https://rebelion.org/fukushima-existe-un-horizonte-mas-alla-de-la-radiacion/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">f2f89e14fd207742</guid>
       <pubDate>Mon, 16 Nov 2026 21:58:01 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/f2f89e14fd207742.mp3" length="2270736" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>William Nordhaus: crecimiento y cambio climático</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/william-nordhaus-crecimiento-y-cambio-climatico/</description>
-      <link>https://rebelion.org/william-nordhaus-crecimiento-y-cambio-climatico/</link>
-      <guid isPermaLink="false">116430d22c77eefb</guid>
-      <pubDate>Sat, 14 Nov 2026 17:59:08 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/116430d22c77eefb.mp3" length="4688640" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
