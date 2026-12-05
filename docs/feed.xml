@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El crecimiento no significa construir el futuro</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/el-crecimiento-no-significa-construir-el-futuro/</description>
+      <link>https://rebelion.org/el-crecimiento-no-significa-construir-el-futuro/</link>
+      <guid isPermaLink="false">0ae16808588a8d4c</guid>
+      <pubDate>Sat, 05 Dec 2026 20:26:02 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/0ae16808588a8d4c.mp3" length="1900656" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>La crisis climática: ¿límites de la naturaleza humana o fracaso de la organización social?</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/la-crisis-climatica-limites-de-la-naturaleza-humana-o-fracaso-de-la-organizacion-social/</description>
+      <link>https://rebelion.org/la-crisis-climatica-limites-de-la-naturaleza-humana-o-fracaso-de-la-organizacion-social/</link>
+      <guid isPermaLink="false">b09621f17788ba72</guid>
+      <pubDate>Sat, 05 Dec 2026 20:25:06 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/b09621f17788ba72.mp3" length="5800320" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Prioridad nacional: Erradicar el fascismo, en todas sus formas, contra todo lo viviente</title>
       <description>Rebelión · Ecología social — https://rebelion.org/prioridad-nacional-erradicar-el-fascismo-en-todas-sus-formas-contra-todo-lo-viviente/</description>
       <link>https://rebelion.org/prioridad-nacional-erradicar-el-fascismo-en-todas-sus-formas-contra-todo-lo-viviente/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">f4c00cbd98e27e1c</guid>
       <pubDate>Mon, 23 Nov 2026 23:48:42 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/f4c00cbd98e27e1c.mp3" length="2823840" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>COP31: anatomía crítica de una cumbre climática</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/cop31-anatomia-critica-de-una-cumbre-climatica/</description>
-      <link>https://rebelion.org/cop31-anatomia-critica-de-una-cumbre-climatica/</link>
-      <guid isPermaLink="false">6883f4f7f5649819</guid>
-      <pubDate>Sat, 21 Nov 2026 19:11:13 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/6883f4f7f5649819.mp3" length="13401504" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Historia, ideas y energía: Las tres dimensiones del devenir humano</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/historia-ideas-y-energia-las-tres-dimensiones-del-devenir-humano/</description>
-      <link>https://rebelion.org/historia-ideas-y-energia-las-tres-dimensiones-del-devenir-humano/</link>
-      <guid isPermaLink="false">dd78ed5cc4210e26</guid>
-      <pubDate>Fri, 20 Nov 2026 20:07:27 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/dd78ed5cc4210e26.mp3" length="1803168" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
