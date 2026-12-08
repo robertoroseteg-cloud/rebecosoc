@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>«Las grandes potencias van a luchar a muerte por los últimos recursos del planeta»</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/las-grandes-potencias-van-a-luchar-a-muerte-por-los-ultimos-recursos-del-planeta/</description>
+      <link>https://rebelion.org/las-grandes-potencias-van-a-luchar-a-muerte-por-los-ultimos-recursos-del-planeta/</link>
+      <guid isPermaLink="false">533ff6c529239814</guid>
+      <pubDate>Tue, 08 Dec 2026 01:54:36 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/533ff6c529239814.mp3" length="2559744" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El crecimiento no significa construir el futuro</title>
       <description>Rebelión · Ecología social — https://rebelion.org/el-crecimiento-no-significa-construir-el-futuro/</description>
       <link>https://rebelion.org/el-crecimiento-no-significa-construir-el-futuro/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">00e070844a56b2db</guid>
       <pubDate>Mon, 23 Nov 2026 23:51:11 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/00e070844a56b2db.mp3" length="5603760" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>COP31: una de las peores cumbres de la historia en un mundo más allá de los 1,5 °C</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/cop31-una-de-las-peores-cumbres-de-la-historia-en-un-mundo-mas-alla-de-los-15-c/</description>
-      <link>https://rebelion.org/cop31-una-de-las-peores-cumbres-de-la-historia-en-un-mundo-mas-alla-de-los-15-c/</link>
-      <guid isPermaLink="false">f4c00cbd98e27e1c</guid>
-      <pubDate>Mon, 23 Nov 2026 23:48:42 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/f4c00cbd98e27e1c.mp3" length="2823840" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
