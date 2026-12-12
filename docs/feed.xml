@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La inteligencia artificial contra la vida</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/la-inteligencia-artificial-contra-la-vida/</description>
+      <link>https://rebelion.org/la-inteligencia-artificial-contra-la-vida/</link>
+      <guid isPermaLink="false">4ddc030e31c341d8</guid>
+      <pubDate>Sat, 12 Dec 2026 05:49:02 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/4ddc030e31c341d8.mp3" length="3294000" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Distinguimos la propaganda climática engañosa de la realidad?</title>
       <description>Rebelión · Ecología social — https://rebelion.org/distinguimos-la-propaganda-climatica-enganosa-de-la-realidad/</description>
       <link>https://rebelion.org/distinguimos-la-propaganda-climatica-enganosa-de-la-realidad/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">2e61167920922f5d</guid>
       <pubDate>Fri, 27 Nov 2026 21:12:07 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/2e61167920922f5d.mp3" length="2430720" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>¿Acabar con el caos climático mientras las empresas de combustibles fósiles se forran?</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/acabar-con-el-caos-climatico-mientras-las-empresas-de-combustibles-fosiles-se-forran/</description>
-      <link>https://rebelion.org/acabar-con-el-caos-climatico-mientras-las-empresas-de-combustibles-fosiles-se-forran/</link>
-      <guid isPermaLink="false">05cf7c1daa35ff65</guid>
-      <pubDate>Fri, 27 Nov 2026 21:11:02 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/05cf7c1daa35ff65.mp3" length="4671072" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
