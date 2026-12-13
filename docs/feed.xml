@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Medidas climáticas en la frontera</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/medidas-climaticas-en-la-frontera/</description>
+      <link>https://rebelion.org/medidas-climaticas-en-la-frontera/</link>
+      <guid isPermaLink="false">591f6ce266da03b8</guid>
+      <pubDate>Sun, 13 Dec 2026 04:21:47 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/591f6ce266da03b8.mp3" length="7041024" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La inteligencia artificial contra la vida</title>
       <description>Rebelión · Ecología social — https://rebelion.org/la-inteligencia-artificial-contra-la-vida/</description>
       <link>https://rebelion.org/la-inteligencia-artificial-contra-la-vida/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">b4fb40162d6b148d</guid>
       <pubDate>Sat, 28 Nov 2026 19:58:29 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/b4fb40162d6b148d.mp3" length="3839760" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La alianza «contra» el clima y el negacionismo ecologista</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/la-alianza-contra-el-clima-y-el-negacionismo-ecologista/</description>
-      <link>https://rebelion.org/la-alianza-contra-el-clima-y-el-negacionismo-ecologista/</link>
-      <guid isPermaLink="false">2e61167920922f5d</guid>
-      <pubDate>Fri, 27 Nov 2026 21:12:07 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/2e61167920922f5d.mp3" length="2430720" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
