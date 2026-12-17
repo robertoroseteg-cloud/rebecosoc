@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>«La resistencia contra la subfluvial no es una cuestión local, es una lucha planetaria»</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/la-resistencia-contra-la-subfluvial-no-es-una-cuestion-local-es-una-lucha-planetaria/</description>
+      <link>https://rebelion.org/la-resistencia-contra-la-subfluvial-no-es-una-cuestion-local-es-una-lucha-planetaria/</link>
+      <guid isPermaLink="false">224f73e7f11d2fc2</guid>
+      <pubDate>Thu, 17 Dec 2026 17:57:05 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/224f73e7f11d2fc2.mp3" length="3924000" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Que vivir no nos cueste la vida</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/que-vivir-no-nos-cueste-la-vida/</description>
+      <link>https://rebelion.org/que-vivir-no-nos-cueste-la-vida/</link>
+      <guid isPermaLink="false">72e583f7c3307c67</guid>
+      <pubDate>Thu, 17 Dec 2026 17:54:27 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/72e583f7c3307c67.mp3" length="2361312" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>África debe repensar la transición energética por falta de financiación climática</title>
       <description>Rebelión · Ecología social — https://rebelion.org/africa-debe-repensar-la-transicion-energetica-por-falta-de-financiacion-climatica/</description>
       <link>https://rebelion.org/africa-debe-repensar-la-transicion-energetica-por-falta-de-financiacion-climatica/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">86f156dd5a2bf3e3</guid>
       <pubDate>Wed, 02 Dec 2026 10:49:37 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/86f156dd5a2bf3e3.mp3" length="2701440" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El Titanic se está hundiendo</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/el-titanic-se-esta-hundiendo/</description>
-      <link>https://rebelion.org/el-titanic-se-esta-hundiendo/</link>
-      <guid isPermaLink="false">ab8c9783e65fd569</guid>
-      <pubDate>Wed, 02 Dec 2026 10:49:17 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/ab8c9783e65fd569.mp3" length="6634656" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Los efectos del Superniño ya alcanzan a Europa: ¿qué podemos esperar este invierno?</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/los-efectos-del-supernino-ya-alcanzan-a-europa-que-podemos-esperar-este-invierno/</description>
-      <link>https://rebelion.org/los-efectos-del-supernino-ya-alcanzan-a-europa-que-podemos-esperar-este-invierno/</link>
-      <guid isPermaLink="false">284f961bb22be42d</guid>
-      <pubDate>Wed, 02 Dec 2026 10:46:12 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/284f961bb22be42d.mp3" length="2733264" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
