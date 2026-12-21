@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¿Es admirable el comunismo chino?</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/es-admirable-el-comunismo-chino/</description>
+      <link>https://rebelion.org/es-admirable-el-comunismo-chino/</link>
+      <guid isPermaLink="false">dad1e9b031c00989</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:48 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/dad1e9b031c00989.mp3" length="2030832" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>La fiebre del oro de Trump, fiebre para el planeta</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/la-fiebre-del-oro-de-trump-fiebre-para-el-planeta/</description>
+      <link>https://rebelion.org/la-fiebre-del-oro-de-trump-fiebre-para-el-planeta/</link>
+      <guid isPermaLink="false">3cec65724ea6249a</guid>
+      <pubDate>Mon, 21 Dec 2026 21:01:39 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/3cec65724ea6249a.mp3" length="370080" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El coste humano del retroceso de las medidas ambientales en Andalucía</title>
       <description>Rebelión · Ecología social — https://rebelion.org/el-coste-humano-del-retroceso-de-las-medidas-ambientales-en-andalucia/</description>
       <link>https://rebelion.org/el-coste-humano-del-retroceso-de-las-medidas-ambientales-en-andalucia/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">b09621f17788ba72</guid>
       <pubDate>Sat, 05 Dec 2026 20:25:06 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/b09621f17788ba72.mp3" length="5800320" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Prioridad nacional: Erradicar el fascismo, en todas sus formas, contra todo lo viviente</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/prioridad-nacional-erradicar-el-fascismo-en-todas-sus-formas-contra-todo-lo-viviente/</description>
-      <link>https://rebelion.org/prioridad-nacional-erradicar-el-fascismo-en-todas-sus-formas-contra-todo-lo-viviente/</link>
-      <guid isPermaLink="false">c734f06884eee885</guid>
-      <pubDate>Fri, 04 Dec 2026 20:47:35 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/c734f06884eee885.mp3" length="4393152" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El gran negocio verde</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/el-gran-negocio-verde/</description>
-      <link>https://rebelion.org/el-gran-negocio-verde/</link>
-      <guid isPermaLink="false">b651261864b71a73</guid>
-      <pubDate>Fri, 04 Dec 2026 20:46:15 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/b651261864b71a73.mp3" length="5797296" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
