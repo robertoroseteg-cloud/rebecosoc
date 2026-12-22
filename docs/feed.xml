@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>No nos queda otra: decrecimiento o planeta inhóspito</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/no-nos-queda-otra-decrecimiento-o-planeta-inhospito/</description>
+      <link>https://rebelion.org/no-nos-queda-otra-decrecimiento-o-planeta-inhospito/</link>
+      <guid isPermaLink="false">d4225986773fefb0</guid>
+      <pubDate>Tue, 22 Dec 2026 19:18:45 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/d4225986773fefb0.mp3" length="5226048" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Es admirable el comunismo chino?</title>
       <description>Rebelión · Ecología social — https://rebelion.org/es-admirable-el-comunismo-chino/</description>
       <link>https://rebelion.org/es-admirable-el-comunismo-chino/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">0ae16808588a8d4c</guid>
       <pubDate>Sat, 05 Dec 2026 20:26:02 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/0ae16808588a8d4c.mp3" length="1900656" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La crisis climática: ¿límites de la naturaleza humana o fracaso de la organización social?</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/la-crisis-climatica-limites-de-la-naturaleza-humana-o-fracaso-de-la-organizacion-social/</description>
-      <link>https://rebelion.org/la-crisis-climatica-limites-de-la-naturaleza-humana-o-fracaso-de-la-organizacion-social/</link>
-      <guid isPermaLink="false">b09621f17788ba72</guid>
-      <pubDate>Sat, 05 Dec 2026 20:25:06 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/b09621f17788ba72.mp3" length="5800320" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
