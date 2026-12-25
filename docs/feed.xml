@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Rebelión navideña</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/rebelion-navidena/</description>
+      <link>https://rebelion.org/rebelion-navidena/</link>
+      <guid isPermaLink="false">ab994ba5a91272f4</guid>
+      <pubDate>Fri, 25 Dec 2026 18:42:37 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/ab994ba5a91272f4.mp3" length="1496304" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Anglo American y Kast son responsables del crimen socioambiental en la cuenca del río Mapocho</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/anglo-american-y-kast-son-responsables-del-crimen-socioambiental-en-la-cuenca-del-rio-mapocho/</description>
+      <link>https://rebelion.org/anglo-american-y-kast-son-responsables-del-crimen-socioambiental-en-la-cuenca-del-rio-mapocho/</link>
+      <guid isPermaLink="false">f3b9ee6e1d0b5fee</guid>
+      <pubDate>Fri, 25 Dec 2026 18:42:05 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/f3b9ee6e1d0b5fee.mp3" length="5675472" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El neoproteccionismo ambiental de la Unión Europea</title>
       <description>Rebelión · Ecología social — https://rebelion.org/el-neoproteccionismo-ambiental-de-la-union-europea/</description>
       <link>https://rebelion.org/el-neoproteccionismo-ambiental-de-la-union-europea/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">4ddc030e31c341d8</guid>
       <pubDate>Sat, 12 Dec 2026 05:49:02 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/4ddc030e31c341d8.mp3" length="3294000" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>¿Distinguimos la propaganda climática engañosa de la realidad?</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/distinguimos-la-propaganda-climatica-enganosa-de-la-realidad/</description>
-      <link>https://rebelion.org/distinguimos-la-propaganda-climatica-enganosa-de-la-realidad/</link>
-      <guid isPermaLink="false">2776b95bc4e4afd6</guid>
-      <pubDate>Fri, 11 Dec 2026 05:49:23 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/2776b95bc4e4afd6.mp3" length="5482080" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«En el siglo XVI la suerte quedó echada para el planeta y hoy lo pagamos con el cambio climático»</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/en-el-siglo-xvi-la-suerte-quedo-echada-para-el-planeta-y-hoy-lo-pagamos-con-el-cambio-climatico/</description>
-      <link>https://rebelion.org/en-el-siglo-xvi-la-suerte-quedo-echada-para-el-planeta-y-hoy-lo-pagamos-con-el-cambio-climatico/</link>
-      <guid isPermaLink="false">04847a4e614cd574</guid>
-      <pubDate>Thu, 10 Dec 2026 02:56:43 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/04847a4e614cd574.mp3" length="2829456" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
