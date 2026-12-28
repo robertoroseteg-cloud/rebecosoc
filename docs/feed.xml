@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El fenómeno de El Niño no era ninguna sorpresa</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/el-fenomeno-de-el-nino-no-era-ninguna-sorpresa/</description>
+      <link>https://rebelion.org/el-fenomeno-de-el-nino-no-era-ninguna-sorpresa/</link>
+      <guid isPermaLink="false">5cb64c53f1d27e1f</guid>
+      <pubDate>Mon, 28 Dec 2026 22:22:16 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/5cb64c53f1d27e1f.mp3" length="2032272" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La Amazonía está cambiando, ¿seguiremos creyendo en lo que vemos?</title>
       <description>Rebelión · Ecología social — https://rebelion.org/la-amazonia-esta-cambiando-seguiremos-creyendo-en-lo-que-vemos/</description>
       <link>https://rebelion.org/la-amazonia-esta-cambiando-seguiremos-creyendo-en-lo-que-vemos/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">e0bef8092eadfb0e</guid>
       <pubDate>Tue, 15 Dec 2026 10:03:23 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/e0bef8092eadfb0e.mp3" length="8640000" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Medidas climáticas en la frontera</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/medidas-climaticas-en-la-frontera/</description>
-      <link>https://rebelion.org/medidas-climaticas-en-la-frontera/</link>
-      <guid isPermaLink="false">591f6ce266da03b8</guid>
-      <pubDate>Sun, 13 Dec 2026 04:21:47 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/591f6ce266da03b8.mp3" length="7041024" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
