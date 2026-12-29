@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>2027: entre la incertidumbre y la necesidad de esperanza</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/2027-entre-la-incertidumbre-y-la-necesidad-de-esperanza/</description>
+      <link>https://rebelion.org/2027-entre-la-incertidumbre-y-la-necesidad-de-esperanza/</link>
+      <guid isPermaLink="false">c865046056e67513</guid>
+      <pubDate>Tue, 29 Dec 2026 19:57:38 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/c865046056e67513.mp3" length="9242352" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El fenómeno de El Niño no era ninguna sorpresa</title>
       <description>Rebelión · Ecología social — https://rebelion.org/el-fenomeno-de-el-nino-no-era-ninguna-sorpresa/</description>
       <link>https://rebelion.org/el-fenomeno-de-el-nino-no-era-ninguna-sorpresa/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">03f596bdce7bbdde</guid>
       <pubDate>Tue, 15 Dec 2026 10:05:27 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/03f596bdce7bbdde.mp3" length="6822432" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«La industria fósil es hoy el equivalente moral de los esclavistas»</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/la-industria-fosil-es-hoy-el-equivalente-moral-de-los-esclavistas/</description>
-      <link>https://rebelion.org/la-industria-fosil-es-hoy-el-equivalente-moral-de-los-esclavistas/</link>
-      <guid isPermaLink="false">e0bef8092eadfb0e</guid>
-      <pubDate>Tue, 15 Dec 2026 10:03:23 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/e0bef8092eadfb0e.mp3" length="8640000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
