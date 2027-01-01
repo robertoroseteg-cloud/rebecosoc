@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¡No a la exploración petrolera en la costa de la Moskitia!</title>
+      <description>Rebelión · Ecología social — https://rebelion.org/no-a-la-exploracion-petrolera-en-la-costa-de-la-moskitia/</description>
+      <link>https://rebelion.org/no-a-la-exploracion-petrolera-en-la-costa-de-la-moskitia/</link>
+      <guid isPermaLink="false">bb4399fa59a133b4</guid>
+      <pubDate>Fri, 01 Jan 2027 19:46:01 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/bb4399fa59a133b4.mp3" length="270144" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El vertedero en el patio trasero</title>
       <description>Rebelión · Ecología social — https://rebelion.org/el-vertedero-en-el-patio-trasero/</description>
       <link>https://rebelion.org/el-vertedero-en-el-patio-trasero/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">d6ebe23218655560</guid>
       <pubDate>Fri, 18 Dec 2026 17:42:12 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/d6ebe23218655560.mp3" length="4886640" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«La resistencia contra la subfluvial no es una cuestión local, es una lucha planetaria»</title>
-      <description>Rebelión · Ecología social — https://rebelion.org/la-resistencia-contra-la-subfluvial-no-es-una-cuestion-local-es-una-lucha-planetaria/</description>
-      <link>https://rebelion.org/la-resistencia-contra-la-subfluvial-no-es-una-cuestion-local-es-una-lucha-planetaria/</link>
-      <guid isPermaLink="false">224f73e7f11d2fc2</guid>
-      <pubDate>Thu, 17 Dec 2026 17:57:05 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecosoc/episodios/224f73e7f11d2fc2.mp3" length="3924000" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
